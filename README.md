@@ -39,3 +39,4 @@ A HyperFrames project is just HTML. Agents edit it like code; you preview it lik
 Same license as upstream. Original HyperFrames by [HeyGen](https://github.com/heygen-com/hyperframes). Unofficial fork — not affiliated with HeyGen.
  
  
+ 
